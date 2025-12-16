@@ -1,0 +1,8 @@
+{
+  "version": "2.0",
+  "envId": "development-8go4vuf092e0c6a7",
+  "$schema": "https://framework-1258016615.tcloudbaseapp.com/schema/latest.json",
+  "cloudrun": {
+    "name": "ibot-wenbograph"
+  }
+}
